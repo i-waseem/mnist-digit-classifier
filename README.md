@@ -59,7 +59,7 @@ problem — one of the most important concepts in production ML.
 
 1. Clone the repository
 ```bash
-git clone https://github.com/YOURUSERNAME/mnist-digit-classifier
+git clone https://github.com/i-waseem/mnist-digit-classifier
 cd mnist-digit-classifier
 ```
 
